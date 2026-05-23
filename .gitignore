@@ -1,0 +1,28 @@
+# === File video nặng ===
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# === File model nặng ===
+*.pt
+*.pth
+*.onnx
+*.weights
+*.h5
+*.pkl
+
+# === Dataset (rất nặng) ===
+datasets/
+
+# === Ảnh & capture ===
+test_images/
+hawkbot_capture/images/
+input_images_*/
+
+# === Cache ===
+__pycache__/
+*.pyc
+*.egg-info/
+.gradio/

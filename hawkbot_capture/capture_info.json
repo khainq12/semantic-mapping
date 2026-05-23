@@ -1,0 +1,9 @@
+{
+  "session": "20260523_154105",
+  "frames": 256,
+  "odom_entries": 4679,
+  "duration": 120,
+  "camera_fps": 16.0,
+  "output_dir": "/tmp/hawkbot_capture",
+  "total_distance_m": 0.08532518631569068
+}
